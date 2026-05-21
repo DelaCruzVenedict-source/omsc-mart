@@ -1,0 +1,4 @@
+node_modules/
+omsc_mart.db
+public/uploads/*
+!public/uploads/.gitkeep

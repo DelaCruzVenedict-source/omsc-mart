@@ -1,0 +1,36 @@
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== Database =====
+*.db
+*.db-shm
+*.db-wal
+
+# ===== Uploaded Images =====
+public/uploads/*
+!public/uploads/.gitkeep
+
+# ===== Environment Variables =====
+.env
+.env.local
+.env.production
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Editor Files =====
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ===== Logs =====
+logs/
+*.log
